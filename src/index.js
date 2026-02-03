@@ -6,7 +6,13 @@ const bcrypt = require('bcrypt');
 
 const app = ecpress();
 
+// use EJS as the viw engine
+
 app.set('view engine', 'ejs');
+app.get('/', (req, res) => {
+    res.render('Login');
+});
+
 
 
 
