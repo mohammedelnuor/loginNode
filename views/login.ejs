@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/dist/styles.css" rel="stylesheet">
+    <title>Login </title>
+</head>
+<body>
+
+    <div class="fura">
+     <div class="container">
+        <h2 class="">Login</h2>
+        <form action="/login" method="post">
+            <div class="from-group">
+                <span class="icon"><ion-icon name="mail-outline"></ion-icon></span>
+
+                <label for="name">Name</label>
+                <input type="name" id="name" name="usrname" placeholder="Enter your name" required autocomplete="off">    
+            </div>
+            <div class="from-group">
+                <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="psw" placeholder="Enter your password" required autocomplete="off">
+        </div>
+            <button type="submit" class="btn">Login</button>
+    </form>
+    <p class="signup">Don't have an account? <a href="/signup">Sign up</a></p>
+
+</div>
+</div>
+  
+</body>
+</html>
