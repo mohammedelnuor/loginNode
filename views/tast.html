@@ -1,0 +1,245 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>insure</title>
+    <link rel="stylesheet" href="./css/master.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+
+    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+<nav class="bg-white shadow relative">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex h-16 items-center justify-between">
+      <!-- Logo -->
+      <div class="flex-shrink-0 flex justify-center sm:justify-start w-full sm:w-auto">
+        <img class="h-8 w-auto" src="./images/logo.svg" alt="Your Company" />
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden sm:flex space-x-4 ml-auto">
+        <a href="#" class="px-3 py-2 text-sm font-medium text-black hover:text-blue-600">How we work</a>
+        <a href="#" class="px-3 py-2 text-sm font-medium text-black hover:text-blue-600">Blog</a>
+        <a href="#" class="px-3 py-2 text-sm font-medium text-black hover:text-blue-600">Account</a>
+        <a href="#" class="px-3 py-2 text-sm font-medium text-black hover:text-blue-600">View Plans</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="sm:hidden absolute right-2">
+        <button id="menu-btn" class="inline-flex items-center justify-center rounded-md p-2 text-black hover:bg-gray-200 focus:outline-none" title="Toggle mobile menu">
+          <!-- open icon -->
+          <svg id="open-icon" class="h-6 w-6 block" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <!-- close icon -->
+          <svg id="close-icon" class="h-6 w-6 hidden" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden sm:hidden px-2 pt-2 pb-3 space-y-1 bg-white shadow">
+    <a href="#" class="block px-3 py-2 text-base font-medium text-black hover:text-blue-600">How we work</a>
+    <a href="#" class="block px-3 py-2 text-base font-medium text-black hover:text-blue-600">Blog</a>
+    <a href="#" class="block px-3 py-2 text-base font-medium text-black hover:text-blue-600">Account</a>
+    <a href="#" class="block px-3 py-2 text-base font-medium text-black hover:text-blue-600">View Plans</a>
+  </div>
+</nav>
+
+
+
+<!-- start hedar -->
+
+ <header class="">
+
+    <div class="flex flex-col-reverse lg:flex-row items-center justify-between max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 gap-10">
+
+        <div class="lg:w-1/2">
+            <h1 class="text-4xl font-bold text-indigo-900">Humanizing your insurance</h1>
+            <p class="mt-4 text-gray-600 text-lg">Get your life insurance coverage easier and faster. We blend our expertise and technology to help you find the plan that's right for you. Ensure you and your loved ones are protected.</p>
+            <button class="bg-indigo-900 text-white px-6 py-3 rounded-full hover:bg-indigo-700 mt-5">View Plans</button>
+        </div>
+        <div class="h2 lg:w-1/2">
+            <img class="rounded-xl" src="./images/image-intro-desktop.jpg" alt="illustration-intro" />
+        </div>
+
+
+
+    </div>
+
+ </header>
+
+
+ <!-- start section1 -->
+
+ <section class="slite-1 mt-48">
+
+    <h1 class="text-4xl font-bold text-indigo-900 text-center mt-12 mb-10">were different</h1>
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-10 gap-10">
+
+        
+        <div class="flex flex-col-reverse lg:flex-row items-center justify-center gap-4" >
+
+            <div class="lg:w-1/2 ">
+                <div class="flex flex-col items-center justify-center md:text-start text-center   md:flex-none md:items-start md:justify-start">
+                    <img  src="./images/icon-snappy-process.svg" class="rounded-xl" alt="m">
+                <h1 class="mt-7 mb-4 text-2xl font-bold ">snappy process</h1>
+                <p class="text-gray-600 text-lg"> Our application process can be completed in minutes, not hours. Don't get stuck filling in tedious forms.</p>
+                </div>
+
+                
+            </div>
+            <div class="lg:w-1/2">
+                   <div class="flex flex-col items-center justify-center md:text-start text-center   md:flex-none md:items-start md:justify-start">
+                    <img src="./images/icon-affordable-prices.svg" class="rounded-xl" alt="m">
+                   <h1 class="mt-7 mb-4 text-2xl font-bold ">affordadble pricees</h1>
+                    <p class="text-gray-600 text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis facilis culpa ab iste quia voluptates.</p>
+                   </div>
+                  
+            </div>
+            <div class="lg:w-1/2">
+                   <div class="flex flex-col items-center justify-center md:text-start text-center    md:flex-none md:items-start md:justify-start">
+                    <img src="./images/icon-people-first.svg" class="rounded-xl" alt="m">
+                   <h1 class="mt-7 mb-4 text-2xl font-bold ">people first</h1>
+                   <p class="text-gray-600 text-lg"> Our application process can be completed in minutes, not hours. Don't get stuck filling in tedious forms.</p>
+                   </div>
+                   
+            </div>
+
+
+        </div>
+
+    </div>
+ </section>
+
+
+ <!-- start secion2 -->
+
+ <section class="slite-2 mt-10">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-10 gap-10">
+
+        <div class="bg-indigo-900 rounded-2xl text-center text-white py-16 px-8 flex flex-col md:flex-row  items-center justify-between gap-6">
+            <h1 class="text-4xl font-bold">fined out more about how we work</h1>
+            <button class="bg-white text-indigo-900 px-6 py-3 rounded-full hover:bg-indigo-700 mt-5 uppercase cursor-pointer duration-200">how we work</button>
+        </div>
+    </div>
+ </section>
+
+
+ <footer>
+    <!-- ===== CTA band ===== -->
+
+
+<!-- ===== Footer ===== -->
+<footer class="bg-[#fafafa] text-[#2b2b2b] mt-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <!-- Top: logo + social -->
+    <div class="flex flex-col items-center gap-6 border-b border-black/10 py-10 sm:flex-row sm:justify-between">
+      <!-- Logo (بدّل بصورة إن وُجدت) -->
+      <a href="#" class="text-2xl font-extrabold tracking-wider">INSURE</a>
+
+      <!-- Social -->
+      <div class="flex items-center gap-3">
+        <a href="#" aria-label="Facebook"
+           class="size-9 grid place-items-center rounded-full border border-black/15 hover:bg-black/5 transition">
+          <svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true">
+            <path d="M13 10h3V7h-3c-1.657 0-3 1.343-3 3v2H8v3h2v6h3v-6h2.5l.5-3H13v-2c0-.552.448-1 1-1z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Twitter"
+           class="size-9 grid place-items-center rounded-full border border-black/15 hover:bg-black/5 transition">
+          <svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true">
+            <path d="M22 5.8c-.7.3-1.5.6-2.3.7.8-.5 1.4-1.3 1.7-2.2-.7.5-1.7.9-2.6 1.1A3.9 3.9 0 0 0 12 8.4c0 .3 0 .6.1.8A11 11 0 0 1 3 5.4a3.9 3.9 0 0 0 1.2 5.2 3.8 3.8 0 0 1-1.8-.5v.1c0 1.9 1.4 3.6 3.3 4-.4.1-.8.2-1.2.2-.3 0-.6 0-.9-.1a3.9 3.9 0 0 0 3.6 2.7A7.8 7.8 0 0 1 2 19.5 11 11 0 0 0 7.9 21c7.2 0 11.2-6 11.2-11.1v-.5c.8-.5 1.5-1.2 2.1-1.9z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Pinterest"
+           class="size-9 grid place-items-center rounded-full border border-black/15 hover:bg-black/5 transition">
+          <svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C7 2 4 5.5 4 9.6c0 3 1.7 5 4.1 5 .6 0 1.4-.3 1.6-.9l.5-2c.2.5.8 1 1.5 1 2.1 0 3.7-1.9 3.7-4.2 0-2.8-2.3-4.9-5.3-4.9-3.6 0-5.5 2.4-5.5 5 0 1.2.5 2.6 1.4 3.4.2.2.2.3.1.6-.1.2-.4 1.4-.4 1.6 0 .2.1.3.3.2 1.2-.5 2-1.9 2.3-2.7.1-.3.1-.5 0-.8-.1-.4-.3-1.1-.3-1.5 0-1.9 1.4-3.2 3.3-3.2 1.6 0 2.8 1.1 2.8 2.7 0 2-.9 3.7-2 3.7-.6 0-1.1-.5-1-1.2.2-.9.6-1.9.6-2.6 0-1.7-2.4-1.5-2.4.8 0 .7.2 1.2.1 1.6-.1.6-.4 1.6-.5 2-.1.4-.5 1.3-.8 1.9-.2.5-.5 1.7-.9 2.2-.3.5-.9 1.7-1.3 2.5.5.2 1.2.3 1.8.3 5 0 8-3.4 8-7.6C20 5.5 16.9 2 12 2z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Instagram"
+           class="size-9 grid place-items-center rounded-full border border-black/15 hover:bg-black/5 transition">
+          <svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm5.25-3.25a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom: link columns -->
+    <div class="grid grid-cols-2 gap-8 py-10 text-sm md:grid-cols-4">
+      <div>
+        <h3 class="uppercase tracking-widest text-gray-500 mb-4">Our company</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:underline">How we work</a></li>
+          <li><a href="#" class="hover:underline">Why Insure?</a></li>
+          <li><a href="#" class="hover:underline">View plans</a></li>
+          <li><a href="#" class="hover:underline">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="uppercase tracking-widest text-gray-500 mb-4">Help me</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:underline">FAQ</a></li>
+          <li><a href="#" class="hover:underline">Terms of use</a></li>
+          <li><a href="#" class="hover:underline">Privacy policy</a></li>
+          <li><a href="#" class="hover:underline">Cookies</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="uppercase tracking-widest text-gray-500 mb-4">Contact</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:underline">Sales</a></li>
+          <li><a href="#" class="hover:underline">Support</a></li>
+          <li><a href="#" class="hover:underline">Live chat</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="uppercase tracking-widest text-gray-500 mb-4">Others</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:underline">Careers</a></li>
+          <li><a href="#" class="hover:underline">Press</a></li>
+          <li><a href="#" class="hover:underline">Licenses</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <p class="text-center text-sm text-gray-500 py-6">&copy; 2025 mohammed alnuor. All rights reserved.</p>
+  </div>
+</footer>
+
+ </footer>
+
+ <div> 
+    <h1 class="bg-white py-16 bg-indigo-900">footer</h1>
+
+ </div>
+
+
+
+
+
+
+
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

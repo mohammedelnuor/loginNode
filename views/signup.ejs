@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>signup</title>
+    <link rel="stylesheet" href="./css/master.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 flex items-center justify-center min-h-screen font-sans">
+    <div class="fura max-w-md w-full mx-auto p-6 bg-white rounded-xl shadow-lg">
+      <div class="container bg-white p-6 rounded-lg shadow-md curs">
+        
+        <h2 class="text-center mb-6 text-green-600 text-4xl font-extrabold tracking-wide">
+          Sign Up
+        </h2>
+        
+        <form action="/signup" method="post" class="space-y-4">
+          
+          <div class="from-group">
+            <span class="icon text-gray-400 mr-2">
+              <ion-icon name="person-outline"></ion-icon>
+            </span>
+            <label for="username" class="block text-sm font-medium text-gray-700 mb-1">Username</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Enter your username"
+              required
+              autocomplete="off"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+            />
+          </div>
+          
+          <div class="from-group">
+            <span class="icon text-gray-400 mr-2">
+              <ion-icon name="mail-outline"></ion-icon>
+            </span>
+            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+              autocomplete="off"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+            />
+          </div>
+          
+          <div class="from-group">
+            <span class="icon text-gray-400 mr-2">
+              <ion-icon name="lock-closed-outline"></ion-icon>
+            </span>
+            <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+              autocomplete="off"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+            />
+          </div>
+          
+          <div class="text-center">
+            <button
+              type="submit"
+              class="btn mt-6 bg-green-600 hover:bg-green-700 h-12 rounded-full text-white font-semibold w-2/3 transition duration-200"
+            >
+              Sign Up
+            </button>
+          </div>
+        
+        </form>
+        
+        <p class="signup text-center mt-6 text-sm text-gray-600">
+          Already have an account? 
+          <a href="/" class="text-green-600 hover:underline">Login</a>
+        </p>
+      
+      </div>
+    </div>
+  </body>
+</html>

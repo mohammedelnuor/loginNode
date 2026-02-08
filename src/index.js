@@ -1,6 +1,8 @@
 const ecpress = require('express');
 const path = require('path');
 const bcrypt = require('bcrypt');
+const collection = require('./config');
+const { register } = require('module');
 
 
 
@@ -22,6 +24,17 @@ app.get("/signup", (req, res) => {
 
 
 
+
+// registe user
+app.post("/signup", async (req, res) => {
+ 
+    const data = {
+        name: req.body.usrname,
+        password: req.body.psssword
+    };
+});
+
+const userdata = new collection(data);
 
 
 const port = 5000;
