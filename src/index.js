@@ -7,6 +7,9 @@ const { register } = require('module');
 
 
 const app = ecpress();
+app.use(ecpress.json());
+
+app.use(ecpress.urlencoded({ extended: false }));
 
 // use EJS as the viw engine
 
@@ -28,13 +31,22 @@ app.get("/signup", (req, res) => {
 // registe user
 app.post("/signup", async (req, res) => {
  
+  
+
     const data = {
-        name: req.body.usrname,
-        password: req.body.psssword
-    };
+  name: req.body.usrname,
+  password: req.body.psssword
+};
+
+
+
+ const userdata = await collection.insertMany(data);
+
+    
+    console.log(userdata);
 });
 
-const userdata = new collection(data);
+
 
 
 const port = 5000;
